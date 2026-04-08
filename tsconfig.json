@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "module": "CommonJS", 
+    "target": "ES2022",
+    "outDir": "out",
+    "lib": ["ES2022", "DOM"], // Adding DOM helps with some global timer types
+    "sourceMap": true,
+    "rootDir": "src",
+    "strict": true,
+    "types": ["node", "vscode"],
+    "esModuleInterop": true,   // This helps different types of libraries play nice together
+    "skipLibCheck": true       // This tells TypeScript: "Don't worry about errors inside the library files themselves"
+  }
+}
